@@ -19,7 +19,7 @@ int main () {
     livro1.autor = "J.K._Rowling";
 
     while (true) {
-        cout<<"---------- BIBLIOTECA ----------"<<endl;
+        cout<<"---------- BIBLIOTECA GAMER ----------"<<endl;
         cout<<"Qual sessao voce quer entrar? (s1, s2 ou s3) ou 'sair':"<<endl;
         cin >> comando;
         
@@ -53,4 +53,5 @@ int main () {
             cout<<"Opcao invalida! tente novamente."<<endl;
         }
     }
+    
 }
