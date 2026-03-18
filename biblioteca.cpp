@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+#include <map>
 
 using namespace std;
 
@@ -10,6 +11,9 @@ struct livro {
 };
 
 int main () {
+
+    map<int, string> livru = { {1, "Harry Potter"}};
+
     int sim_ou_nao;
     string comando;
 
@@ -25,11 +29,11 @@ int main () {
         
         if (comando == "s1") {
             cout<<"===== LIVROS DA PRIMEIRA SESSAO ====="<<endl;
-            cout<<"Nome: "<<livro1.nome<<endl;
+            cout<<"[1]"<<livro1.nome<<endl;
 
-            cout<<"\ndigite o nome do livro para acessa-lo\n";
-            cin.ignore();
-            getline(cin, comando);
+            cout<<"\ndigite o numero do livro para acessa-lo\n";
+            cin>>comando;
+            livru.at(stoi(comando));
 
             if (comando == "harry potter e a pedra filosofal") {
                 cout<<"\nNome: "<<livro1.nome<<"\nData de lancamento: "<<livro1.lancamento<<"\nAutor: "<<livro1.autor<<endl;
