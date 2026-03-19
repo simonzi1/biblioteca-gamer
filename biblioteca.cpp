@@ -12,7 +12,7 @@ struct livro {
 
 int main () {
 
-    map<int, string> livru = { {1, "Harry Potter"}};
+    
 
     int sim_ou_nao;
     string comando;
@@ -21,6 +21,8 @@ int main () {
     livro1.nome = "Harry_Potter_e_a_pedra_filosofal";
     livro1.lancamento = "26/06/1997";
     livro1.autor = "J.K._Rowling";
+    
+    map<int, livro> livru = { {1, livro1}};
 
     while (true) {
         cout<<"---------- BIBLIOTECA GAMER ----------"<<endl;
@@ -35,9 +37,7 @@ int main () {
             cin>>comando;
             livru.at(stoi(comando));
 
-            if (comando == "harry potter e a pedra filosofal") {
-                cout<<"\nNome: "<<livro1.nome<<"\nData de lancamento: "<<livro1.lancamento<<"\nAutor: "<<livro1.autor<<endl;
-            }
+
 
             cout<<"\n(Aperte 'voltar' para voltar para a tela principal)"<<endl;
             string pausa;
