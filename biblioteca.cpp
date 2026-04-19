@@ -36,8 +36,16 @@ int main () {
             cout<<"\ndigite o numero do livro para acessa-lo\n";
             cin>>comando;
             livru.at(stoi(comando));
+            int n1 = stoi(comando);
 
+            if (livru.count(n1)) {
+                livro1 = livru.at(n1);
 
+                cout<<"Nome: "<<livro1.nome<<endl;
+                cout<<"Data de lancamento: "<<livro1.lancamento<<endl;
+                cout<<"Autor do livro"<<livro1.autor<<endl;
+                break;
+            }
 
             cout<<"\n(Aperte 'voltar' para voltar para a tela principal)"<<endl;
             string pausa;
